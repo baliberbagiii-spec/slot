@@ -1,0 +1,24 @@
+body{
+margin:0;
+background:#0d0f26;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.app{
+padding-top:20px;
+}
+
+.spin{
+width:140px;
+height:140px;
+border-radius:100px;
+border:none;
+font-size:30px;
+background:linear-gradient(180deg,#ffd700,#ff9f00);
+color:black;
+font-weight:bold;
+box-shadow:0 0 20px gold;
+cursor:pointer;
+}
